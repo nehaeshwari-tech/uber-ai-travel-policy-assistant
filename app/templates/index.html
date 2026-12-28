@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelAI | Business Travel Assistant</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">✈</div>
+                <div>
+                    <h2>TravelAI</h2>
+                    <p>Policy Assistant</p>
+                </div>
+            </div>
+
+            <button id="clear-btn" class="new-chat">
+                + New Conversation
+            </button>
+
+            <div class="employee-section">
+                <label for="employee-id">EMPLOYEE PROFILE</label>
+
+                <input
+                    type="text"
+                    id="employee-id"
+                    placeholder="Enter Employee ID"
+                >
+
+                <small>Example: EMP001</small>
+            </div>
+
+            <div class="sidebar-info">
+                <p>ASSISTANCE AREAS</p>
+
+                <ul>
+                    <li>Travel policies</li>
+                    <li>Employee eligibility</li>
+                    <li>Trip validation</li>
+                    <li>Expense reimbursement</li>
+                    <li>Travel approvals</li>
+                </ul>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h3>AI Travel & Policy Assistant</h3>
+                    <p>Company travel policy guidance</p>
+                </div>
+
+                <span class="status">
+                    <span class="status-dot"></span>
+                    Assistant
+                </span>
+            </header>
+
+            <div id="chat-box" class="chat-box">
+
+                <section id="welcome-screen" class="welcome-screen">
+
+                    <div class="welcome-icon">✈</div>
+
+                    <h1>How can I help with your business travel?</h1>
+
+                    <p>
+                        Get guidance on company policies, validate trips,
+                        check eligibility and calculate reimbursement.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion">
+                            <strong>Travel Policy</strong>
+                            <span>What is the airport travel limit in India?</span>
+                        </button>
+
+                        <button class="suggestion">
+                            <strong>Employee Eligibility</strong>
+                            <span>Am I eligible for business travel?</span>
+                        </button>
+
+                        <button class="suggestion">
+                            <strong>Trip Validation</strong>
+                            <span>Validate my airport trip costing INR 2500 at 14:30.</span>
+                        </button>
+
+                        <button class="suggestion">
+                            <strong>Reimbursement</strong>
+                            <span>Calculate reimbursement for INR 2500 with a limit of INR 2000.</span>
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <div id="error-message" class="error-message"></div>
+
+            <div class="composer">
+
+                <div class="input-wrapper">
+
+                    <textarea
+                        id="question"
+                        rows="1"
+                        placeholder="Ask anything about business travel..."
+                    ></textarea>
+
+                    <button id="send-btn" class="send-btn" aria-label="Send question">
+                        ➤
+                    </button>
+
+                </div>
+
+                <p>
+                    AI-generated guidance. Verify important travel decisions
+                    against company policy.
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
