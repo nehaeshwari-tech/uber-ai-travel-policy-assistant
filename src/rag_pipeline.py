@@ -11,7 +11,7 @@ load_dotenv()
 
 
 # LLM model
-MODEL_NAME = "openai/gpt-oss-20b"
+MODEL_NAME = "openai/gpt-oss-120b"
 
 
 # System prompt
