@@ -1,0 +1,7 @@
+employee_id,country,employee_type,department,eligibility_status
+EMP001,India,Full-Time,Technology,Eligible
+EMP002,India,Full-Time,Operations,Eligible
+EMP003,India,Intern,Technology,Approval Required
+EMP004,India,Contractor,Operations,Not Eligible
+EMP005,US,Full-Time,Technology,Eligible
+EMP006,US,Contractor,Finance,Approval Required
